@@ -144,15 +144,9 @@ body {
     margin-top: 0.5rem;
 }
 
-.hero-whatsapp-btn {
+.hero-form-btn {
     font-size: 1.05rem;
     padding: 1.05rem 2.2rem;
-    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.35);
-    display: inline-flex;
-    align-items: center;
-    gap: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.5px;
 }
 
 .hero-panel-right {
