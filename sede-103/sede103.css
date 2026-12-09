@@ -452,3 +452,10 @@ h1, h2, h3 { font-family: var(--font-heading); line-height: 1.2; color: var(--gr
         background: linear-gradient(90deg, rgba(20,42,30,.85) 0%, rgba(20,42,30,.68) 38%, rgba(20,42,30,.25) 58%, rgba(20,42,30,0) 70%);
     }
 }
+
+/* Título del hero en 3 líneas fijas */
+.hero-slider .hero-title .hl { display: block; }
+@media (max-width: 760px) {
+    .hero-slider .hero-title { font-size: 6.6vw; }
+    .hero-slider .hero-title .hl { white-space: nowrap; }
+}
