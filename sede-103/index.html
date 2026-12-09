@@ -16,7 +16,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Rufina:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="sede103.css?v=2">
+    <link rel="stylesheet" href="sede103.css?v=3">
 </head>
 <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M3RSPCSP" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -35,21 +35,50 @@
     </header>
 
     <main>
-        <!-- HERO con formulario -->
-        <section class="hero hero-split" id="inicio">
-            <div class="hero-bg" style="background-image:url('../20210810_181225.webp')"></div>
+        <!-- HERO con imágenes que rotan -->
+        <section class="hero hero-slider" id="inicio">
+            <div class="hero-slides" aria-hidden="false">
+                <div class="hero-slide is-active" style="background-image:url('../20210810_181225.webp')" role="img" aria-label="Lobby de Calucé Sede 103"></div>
+                <div class="hero-slide" style="background-image:url('../al_caluce_med_ale_0541.webp')" role="img" aria-label="Gran salón"></div>
+                <div class="hero-slide" style="background-image:url('../gallery-images/IMG_8244.webp')" role="img" aria-label="Gimnasio con vista a la ciudad"></div>
+                <div class="hero-slide" style="background-image:url('../gallery-images/IMG_6405.webp')" role="img" aria-label="Habitación con baño privado"></div>
+                <div class="hero-slide" style="background-image:url('../gallery-images/IMG_1967.webp')" role="img" aria-label="Biblioteca y sala audiovisual"></div>
+            </div>
             <div class="hero-shade"></div>
-            <div class="wrap hero-grid">
-                <div class="hero-inner">
-                    <span class="eyebrow">Calucé Sede Bogotá 103 · Norte de Bogotá</span>
-                    <h1 class="hero-title">Tu próximo senior living: <em>la comodidad de un hotel</em> con cuidado especializado</h1>
-                    <p class="hero-lead">En la Carrera 16 con Calle 103, Calucé 103 reúne habitaciones modernas con baño privado, terraza panorámica, gimnasio y un equipo de salud que acompaña a cada residente las 24 horas.</p>
+            <div class="wrap hero-inner">
+                <span class="eyebrow">Calucé Sede Bogotá 103 · Norte de Bogotá</span>
+                <h1 class="hero-title">Tu próximo senior living: <em>la comodidad de un hotel</em> con cuidado especializado</h1>
+                <p class="hero-lead">En la Carrera 16 con Calle 103, Calucé 103 reúne habitaciones modernas con baño privado, terraza panorámica, gimnasio y un equipo de salud que acompaña a cada residente las 24 horas.</p>
+                <div class="hero-ctas">
+                    <a href="#formulario" class="btn btn-lime">Quiero conocer precios</a>
+                    <a href="#formulario" class="btn btn-ghost">Ver el recorrido en video</a>
+                </div>
+                <div class="hero-dots">
+                    <button type="button" class="hero-dot is-active" data-slide="0" aria-label="Ver imagen 1"></button>
+                    <button type="button" class="hero-dot" data-slide="1" aria-label="Ver imagen 2"></button>
+                    <button type="button" class="hero-dot" data-slide="2" aria-label="Ver imagen 3"></button>
+                    <button type="button" class="hero-dot" data-slide="3" aria-label="Ver imagen 4"></button>
+                    <button type="button" class="hero-dot" data-slide="4" aria-label="Ver imagen 5"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEO + FORMULARIO -->
+        <section class="video-form" id="formulario">
+            <div class="wrap video-form-grid">
+                <div class="video-col">
+                    <h2 class="video-col-title">Mira este video recorrido por nuestras sedes</h2>
+                    <button type="button" class="video-card" data-youtube="F8IbhMxmTkQ" aria-label="Reproducir video recorrido por las sedes de Calucé">
+                        <img src="../Caluce-chia-07.webp" alt="" loading="lazy">
+                        <span class="play"></span>
+                    </button>
+                    <p class="video-col-text">Vive con todas tus pertenencias y comodidades, en un entorno de calma, con el respaldo de la mejor atención médica y social.</p>
                 </div>
 
-                <div class="form-card hero-form" id="formulario">
+                <div class="form-card">
                     <h2 class="form-title">Recibe precios e información de la Sede 103</h2>
                     <p class="form-sub">Desde <strong>$12.900.000</strong> al mes, todo incluido. Un asesor te contacta y agenda tu visita.</p>
-                    <form class="lead-form" data-lead-form data-source="Landing Sede 103 Caluce - Hero">
+                    <form class="lead-form" data-lead-form data-source="Landing Sede 103 Caluce - Video">
                         <input type="hidden" name="sede" value="103">
                         <label class="field"><span>Nombre completo</span><input type="text" name="nombre" required placeholder="Ej. Ana Gómez" autocomplete="name"></label>
                         <div class="field-row">
@@ -298,6 +327,6 @@
         </div>
     </div>
 
-    <script src="sede103.js?v=1"></script>
+    <script src="sede103.js?v=2"></script>
 </body>
 </html>

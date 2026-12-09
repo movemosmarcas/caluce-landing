@@ -85,6 +85,30 @@
         });
     });
 
+    // ---------- Imágenes del hero que rotan ----------
+    var slides = document.querySelectorAll('.hero-slide');
+    var dots = document.querySelectorAll('.hero-dot');
+    if (slides.length > 1) {
+        var current = 0, timer = null;
+        var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var show = function (i) {
+            slides[current].classList.remove('is-active');
+            if (dots[current]) dots[current].classList.remove('is-active');
+            current = (i + slides.length) % slides.length;
+            slides[current].classList.add('is-active');
+            if (dots[current]) dots[current].classList.add('is-active');
+        };
+        var start = function () {
+            if (reduce) return;
+            clearInterval(timer);
+            timer = setInterval(function () { show(current + 1); }, 5000);
+        };
+        dots.forEach(function (d) {
+            d.addEventListener('click', function () { show(Number(d.dataset.slide)); start(); });
+        });
+        start();
+    }
+
     // ---------- CTA flotante en móvil ----------
     var sticky = document.querySelector('.sticky-cta');
     var contact = document.getElementById('contacto');
