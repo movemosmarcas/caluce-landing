@@ -440,3 +440,15 @@ h1, h2, h3 { font-family: var(--font-heading); line-height: 1.2; color: var(--gr
     .hero-slider .hero-lead { font-size: .98rem; margin-bottom: 1.5rem; }
     .hero-slider .hero-title { font-size: 1.9rem; }
 }
+
+/* Hero: columna de texto más ancha (título en ~3 líneas) */
+@media (min-width: 761px) {
+    .hero-slider .hero-inner > * { max-width: 720px; }
+    .hero-slider .hero-lead { max-width: 600px; }
+    .hero-slider .hero-title { font-size: clamp(2.1rem, 3.8vw, 3.3rem); }
+    .hero-slider .hero-ctas { flex-direction: row; align-items: center; }
+    .hero-slider .hero-ctas .btn { min-width: 0; }
+    .hero-slider .hero-shade {
+        background: linear-gradient(90deg, rgba(20,42,30,.85) 0%, rgba(20,42,30,.68) 38%, rgba(20,42,30,.25) 58%, rgba(20,42,30,0) 70%);
+    }
+}
