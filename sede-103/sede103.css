@@ -389,3 +389,4 @@ h1, h2, h3 { font-family: var(--font-heading); line-height: 1.2; color: var(--gr
     .gallery-grid { grid-template-columns: 1fr 1fr; }
     .location .btn { width: 100%; }
 }
+.hero-split .hero-lead { margin-bottom: 0; }
